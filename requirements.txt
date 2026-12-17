@@ -1,0 +1,21 @@
+# Python 3.12. Версии зафиксированы для воспроизводимости.
+# Установка для разработки: python -m pip install -r requirements.txt
+
+# Всё, что нужно для работы ETL и API
+-r requirements-runtime.txt
+
+# Графики
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Ноутбуки
+notebook==7.6.5
+ipykernel==7.4.0
+
+# Сборка отчёта и презентации (scripts/build_docs.py; PDF печатает Microsoft Edge)
+pypdf==7.1.1
+
+# Тесты (fakeredis — Redis в памяти для тестов без сервера)
+pytest==9.2.0
+pytest-cov==7.1.0
+fakeredis==2.40.0
